@@ -204,8 +204,8 @@ Each `physical_layout` entry:
 | `meta` | `name` | `"Woyta Pad"` | Display name |
 | `meta` | `version` | — | Version string |
 | `meta` | `maintainer` | — | Author |
-| `usb` | `vid` | `0xCAFE` | USB Vendor ID |
-| `usb` | `pid` | `0x4242` | USB Product ID |
+| `usb` | `vid` | `0x1209` | USB Vendor ID |
+| `usb` | `pid` | `0x5750` | USB Product ID |
 | `usb` | `device_ver` | `0x0100` | USB device version |
 | `usb` | `manufacturer` | `"Woyta Factory"` | USB manufacturer string |
 | `usb` | `product` | from `meta.name` | USB product string |
